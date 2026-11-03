@@ -2,6 +2,10 @@ included:
   - Shared
   - Modules
 
+excluded:
+  - Modules/.build
+  - Modules/.swiftpm
+
 opt_in_rules:
   - array_init
   - balanced_xctest_lifecycle

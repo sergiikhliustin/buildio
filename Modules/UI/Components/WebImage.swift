@@ -25,7 +25,7 @@ package struct WebImage: View {
                     BuildioProgressView(value: progress.fractionCompleted)
                 }
                 .resizable()
-                .aspectRatio(contentMode: .fit)
+                .scaledToFit()
 //            AsyncImage(url: url) { phase in
 //                switch phase {
 //                case .empty:

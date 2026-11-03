@@ -30,7 +30,7 @@ package struct ArtifactsPage: PageType {
                 VStack(spacing: 16) {
                     Image(.hourglass)
                         .resizable()
-                        .aspectRatio(contentMode: .fit)
+                        .scaledToFit()
                         .frame(width: 40, height: 40, alignment: .center)
                     Text("Nothing to show")
                 }

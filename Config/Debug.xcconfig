@@ -1,0 +1,4 @@
+#include "Shared.xcconfig"
+
+// Required by Inject for development-time method interposition.
+OTHER_LDFLAGS = $(inherited) -Xlinker -interposable

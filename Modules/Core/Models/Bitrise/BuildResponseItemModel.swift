@@ -171,7 +171,7 @@ extension JSONValue {
         case .array(let array):
             return array.map({ $0.string })
         case .object(let object):
-            return object.map { (key: String, value: JSONValue) in
+            return object.map { (key: String, value: Self) in
                 return (key: key, value: value.string)
             }
         }

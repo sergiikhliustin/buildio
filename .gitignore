@@ -1,10 +1,10 @@
 
-Buildio.xcodeproj
-Buildio.xcworkspace
-graph.png
-.swiftpm
-Modules/Modules.xcodeproj
-Tuist/.build
-build/XCBuildData
-Modules/Derived
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+**/.swiftpm/
+**/.build/
+DerivedData/
+build/
+Config/Local.xcconfig
 Shared/GoogleService-Info.plist

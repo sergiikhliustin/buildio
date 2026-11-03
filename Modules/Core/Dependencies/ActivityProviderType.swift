@@ -6,6 +6,6 @@
 //
 import Foundation
 
-package protocol ActivityProviderType: AnyObject {
+package protocol ActivityProviderType: AnyObject, Sendable {
     func subscribe() async -> AsyncStream<Date>
 }

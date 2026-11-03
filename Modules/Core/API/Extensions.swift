@@ -72,7 +72,7 @@ extension Dictionary: JSONEncodable {
 
 extension Data: JSONEncodable {
     func encodeToJSON() -> Any {
-        return self.base64EncodedString(options: Data.Base64EncodingOptions())
+        return self.base64EncodedString(options: Self.Base64EncodingOptions())
     }
 }
 

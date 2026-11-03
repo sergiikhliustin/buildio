@@ -116,7 +116,7 @@ package struct BuildioTabBar: View {
                     VStack(alignment: .center, spacing: 6) {
                         Image(selected == item ? item.iconFill : item.icon)
                             .resizable()
-                            .aspectRatio(contentMode: .fit)
+                            .scaledToFit()
                             .frame(width: 20, height: 20)
                         Text(item.name)
                             .font(.footnote)

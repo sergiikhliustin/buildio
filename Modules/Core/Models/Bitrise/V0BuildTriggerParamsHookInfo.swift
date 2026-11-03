@@ -7,7 +7,7 @@
 
 import Foundation
 
-public struct V0BuildTriggerParamsHookInfo: Codable {
+public struct V0BuildTriggerParamsHookInfo: Codable, Sendable {
 
     /** Should be \"bitrise\" */
     public let type: String?

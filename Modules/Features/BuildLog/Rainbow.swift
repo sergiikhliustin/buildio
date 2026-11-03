@@ -13,7 +13,7 @@ import Components
 
 extension Rainbow {
     static func chunkToAttributed(_ chunk: String) -> NSAttributedString {
-        let entry = Rainbow.extractEntry(for: chunk)
+        let entry = Self.extractEntry(for: chunk)
         return entry.segments.reduce(NSMutableAttributedString()) { partialResult, segment in
             partialResult.append(segment.attributedString)
             return partialResult

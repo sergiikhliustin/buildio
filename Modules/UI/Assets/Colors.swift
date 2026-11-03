@@ -27,7 +27,7 @@ public extension Color {
         let str = str.uppercased()
         let seed = [str.first, str.last].compactMap({ $0?.unicodeScalars.first?.value }).map({ Int($0) }).reduce(0, +)
         if seed > 0 {
-            return Color.b_StringColors[seed % Color.b_StringColors.count]
+            return Self.b_StringColors[seed % Self.b_StringColors.count]
         }
         return .white
     }

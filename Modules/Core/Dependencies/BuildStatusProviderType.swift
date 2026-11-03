@@ -8,6 +8,6 @@
 import Foundation
 import Models
 
-package protocol BuildStatusProviderType: AnyObject {
+package protocol BuildStatusProviderType: AnyObject, Sendable {
     func subscribe(id: ObjectIdentifier, build: BuildResponseItemModel) async -> AsyncStream<BuildResponseItemModel>
 }

@@ -73,7 +73,7 @@ extension JSONValue: ExpressibleByBooleanLiteral {
 }
 extension JSONValue: ExpressibleByDictionaryLiteral {
     public init(dictionaryLiteral elements: (String, JSONValue)...) {
-        self = .object([String: JSONValue](uniqueKeysWithValues: elements))
+        self = .object([String: Self](uniqueKeysWithValues: elements))
     }
 }
 extension JSONValue: ExpressibleByArrayLiteral {

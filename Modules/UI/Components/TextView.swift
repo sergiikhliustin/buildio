@@ -84,7 +84,7 @@ private extension UIFont {
         case .body:        style = .body
         default:           style = .body
         }
-        return  UIFont.preferredFont(forTextStyle: style)
+        return  Self.preferredFont(forTextStyle: style)
     }
 }
 #endif

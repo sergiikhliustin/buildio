@@ -9,7 +9,7 @@ import Foundation
 
 public typealias BuildTriggerParamsBuildParams = [String: JSONValue]
 
-public struct BuildTriggerParams: Codable {
+public struct BuildTriggerParams: Codable, Sendable {
 
     public let buildParams: BuildTriggerParamsBuildParams?
     public let hookInfo: V0BuildTriggerParamsHookInfo?

@@ -18,7 +18,7 @@ struct Introspector: ViewModifier {
     func body(content: Content) -> some View {
         content
 #if targetEnvironment(macCatalyst)
-            .introspect(.window, on: .iOS(.v16, .v17, .v18)) { window in
+            .introspect(.window, on: .iOS(.v16, .v17, .v18, .v26, .v27)) { window in
 
                 window.backgroundColor = theme.background
                 let titlebar = window.windowScene?.titlebar
